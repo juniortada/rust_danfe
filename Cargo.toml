@@ -22,3 +22,6 @@ thiserror = { version = "2" }
 typst = { version = "0.15" }
 typst-layout = { version = "0.15" }
 typst-pdf = { version = "0.15" }
+
+[profile.dev.package."*"]
+debug = false
